@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>My Selfie Website</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/webcamjs/1.0.26/webcam.min.js" integrity="sha512-dQIiHSl2hr3NWKKLycPndtpbh5iaHLo6MwrXm7F0FM5e+kL2U16oE9uIwPHUl6fQBeCthiEuV/rzP3MiAB8Vfw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="text-center">
+	<h1 class="m-3 text-primary">Voice Selfie Website</h1>
+	<img id="logo" src="https://cdn.dribbble.com/users/1177707/screenshots/3542644/selfie1.gif">
+	<hr>
+	<h4 class="text-success">Please press allow as soon as popup comes</h4><br>
+	<h2 class="text-danger ">Say my selfie please!</h2>
+
+	<br>
+	<p id="para" class="m-0">Your Voice Output:</p>
+	<textarea id="textbox" readonly></textarea>
+	<br>
+	<button class="btn btn-success text-warning fw-bold" onclick="start()">Start</button>
+	<br>
+	<p class="text-info fw-bold">Press start button to start the voice recording</p>
+
+	<p>Webcam View:</p>
+	<div id="camera"></div>
+	<br>
+	<p>Your Selfie will display here:</p>
+	<div id="result"></div>
+	<br><br><br>
+
+	<script src="main.js"></script>
+
+
+
+
+
+</body>
+</html>

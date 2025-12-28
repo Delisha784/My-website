@@ -1,0 +1,20 @@
+body{
+	background: lightgoldenrodyellow;
+}
+#logo{
+	width: 150px;
+	border-radius: 50%;
+}
+#textbox{
+	width: 300px;
+}
+#camera, #result{
+	width: 350px;
+	height: 250px;
+	margin: auto;
+}
+p{
+	color: navy;
+	font-size: 18px;
+	font-weight: 600;
+}
